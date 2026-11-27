@@ -2786,10 +2786,10 @@
       let brandX = PAD + 22;
       ctx.fillStyle = "#349337";
       ctx.fillText("위드어스", brandX, 79);
-      brandX += ctx.measureText("위드어스").width;
+      brandX += ctx.measureText("위드어스").width + 8;
       ctx.fillStyle = "#1e2c4a";
       ctx.fillText("중앙교회", brandX, 79);
-      brandX += ctx.measureText("중앙교회").width + 6;
+      brandX += ctx.measureText("중앙교회").width + 14;
       ctx.fillStyle = isSun ? "#9e3f31" : "#2f7d46";
       ctx.font = `700 22px ${fontBase}`;
       ctx.fillText("· 묵상", brandX, 78);
@@ -2876,11 +2876,11 @@
       ctx.textAlign = "center";
       ctx.font = `800 30px ${fontBase}`;
       const wm1 = "위드어스", wm2 = "중앙교회";
-      const wmW = ctx.measureText(wm1).width + ctx.measureText(wm2).width;
+      const wmW = ctx.measureText(wm1).width + ctx.measureText(wm2).width + 9;
       let wmx = W / 2 - wmW / 2;
       ctx.fillStyle = "#349337";
       ctx.fillText(wm1, wmx, footY + 52);
-      wmx += ctx.measureText(wm1).width;
+      wmx += ctx.measureText(wm1).width + 9;
       ctx.fillStyle = "#1e2c4a";
       ctx.fillText(wm2, wmx, footY + 52);
       ctx.textAlign = "center";

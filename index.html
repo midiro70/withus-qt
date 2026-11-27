@@ -1,0 +1,3016 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>위드어스중앙교회 주일 말씀 · 매일 묵상</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-soft: #f0ece3;
+      --text: #1f2421;
+      --text-sub: #5c635e;
+      --accent: #2f7d46;
+      --accent-deep: #1f5a32;
+      --accent-light: #e8f2e8;
+      --gold: #a67c37;
+      --gold-bg: #fbf6eb;
+      --sunday: #b84a39;
+      --sunday-bg: #fdf1ef;
+      --border: #e5dfd3;
+      --shadow: 0 4px 18px rgba(31, 36, 33, 0.06);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      padding-bottom: 96px;
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 16px 16px 24px;
+    }
+
+    /* Header */
+    .header {
+      background: var(--accent);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 18px 18px 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 12px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .church-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      padding: 5px 11px 5px 9px;
+      border-radius: 999px;
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0;
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      line-height: 1;
+    }
+
+    .brand-lockup em {
+      font-style: normal;
+      color: #349337;
+    }
+
+    .brand-lockup i {
+      font-style: normal;
+      color: #1e2c4a;
+    }
+
+    .church-brand span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .church-footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 16px;
+      margin-top: 14px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .footer-logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .footer-lockup {
+      display: block;
+      text-align: center;
+      line-height: 1.25;
+    }
+
+    .footer-lockup .denom {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 2.4px;
+      color: #9aa0a6;
+      margin-bottom: 3px;
+    }
+
+    .footer-lockup .mark {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+    }
+
+    .footer-lockup .mark em {
+      font-style: normal;
+      color: #349337;
+    }
+
+    .footer-lockup .mark i {
+      font-style: normal;
+      color: #1e2c4a;
+    }
+
+    .footer-info {
+      font-size: 13.5px;
+      color: var(--text-sub);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    .footer-info a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .footer-link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 10px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .install-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .install-step-box {
+      background: #f8f9f7;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+    }
+
+    .install-step-box strong {
+      display: block;
+      color: var(--accent);
+      margin-bottom: 4px;
+      font-size: 14px;
+    }
+
+    .share-guide-note {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      line-height: 1.45;
+      background: var(--gold-bg);
+      border: 1px solid #eadcc2;
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+
+    .church-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .cal-toggle-btn {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .sermon-title {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 5px;
+    }
+
+    .sermon-meta {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 10px;
+      margin-bottom: 12px;
+    }
+
+    /* Progress */
+    .progress-wrap {
+      background: rgba(0, 0, 0, 0.18);
+      border-radius: 12px;
+      padding: 9px 12px;
+    }
+
+    .progress-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      margin-bottom: 6px;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .progress-bar {
+      height: 7px;
+      background: rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: #d9b26f;
+      border-radius: 999px;
+      transition: width 0.28s ease;
+    }
+
+    /* Monthly Calendar (modal) */
+    .cal-modal-box {
+      max-width: 400px;
+      gap: 10px;
+    }
+
+    .cal-modal-box .cal-header {
+      margin-bottom: 4px;
+    }
+
+    .cal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .cal-month {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .cal-nav {
+      display: flex;
+      gap: 6px;
+    }
+
+    .cal-nav button {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      width: 30px;
+      height: 28px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .cal-weekdays {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-sub);
+      margin-bottom: 6px;
+    }
+
+    .cal-weekdays .sun {
+      color: var(--sunday);
+    }
+
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+    }
+
+    .cal-cell {
+      position: relative;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-sub);
+      font-family: inherit;
+    }
+
+    .cal-cell.has-data {
+      color: var(--text);
+      background: #f9f8f5;
+      border-color: var(--border);
+      cursor: pointer;
+    }
+
+    .cal-cell.has-data.is-sunday {
+      color: var(--sunday);
+      background: var(--sunday-bg);
+      border-color: #f2d2cc;
+    }
+
+    .cal-cell.selected {
+      background: var(--accent) !important;
+      color: #ffffff !important;
+      border-color: var(--accent) !important;
+    }
+
+    .cal-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      margin-top: 2px;
+      background: transparent;
+    }
+
+    .cal-cell.has-data .cal-dot {
+      background: var(--gold);
+    }
+
+    .cal-cell.has-data.is-sunday .cal-dot {
+      background: var(--sunday);
+    }
+
+    .cal-cell.completed .cal-dot {
+      background: #2f855a;
+    }
+
+    .cal-cell.selected .cal-dot {
+      background: #f6e05e;
+    }
+
+    .cal-legend {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      font-size: 11.5px;
+      color: var(--text-sub);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .legend-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* Week Strip (Sun + Mon~Sat) */
+    .day-tabs {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 5px;
+      margin-bottom: 12px;
+    }
+
+    .day-tab {
+      position: relative;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 2px 7px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      font-family: inherit;
+    }
+
+    .day-tab.sunday-tab {
+      background: var(--sunday-bg);
+      border-color: #f0cbc4;
+    }
+
+    .day-tab .dow {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .day-tab.sunday-tab .dow {
+      color: var(--sunday);
+    }
+
+    .day-tab .day-num {
+      display: block;
+      font-size: 10.5px;
+      color: var(--text-sub);
+      margin-top: 1px;
+    }
+
+    .day-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      box-shadow: 0 3px 10px rgba(44, 85, 69, 0.22);
+    }
+
+    .day-tab.sunday-tab.active {
+      background: var(--sunday);
+      border-color: var(--sunday);
+      box-shadow: 0 3px 10px rgba(184, 74, 57, 0.22);
+    }
+
+    .day-tab.active .dow,
+    .day-tab.active .day-num {
+      color: #ffffff;
+    }
+
+    .day-tab .done-dot {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #38a169;
+      display: none;
+    }
+
+    .day-tab.completed .done-dot {
+      display: block;
+    }
+
+    .day-tab.active.completed .done-dot {
+      background: #f6e05e;
+    }
+
+    /* Main Card */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 12px;
+    }
+
+    .day-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+
+    .day-header-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .day-pill {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .day-pill.sunday {
+      color: var(--sunday);
+      background: var(--sunday-bg);
+    }
+
+    .done-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: #2f855a;
+      display: none;
+    }
+
+    .done-badge.visible {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .star-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: #94a3b8;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .star-btn.starred {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #b45309;
+    }
+
+    .memo-box {
+      margin-top: 10px;
+      background: #fffdf7;
+      border: 1px solid #e6dec8;
+      border-radius: 14px;
+      padding: 10px 12px;
+    }
+
+    .memo-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .memo-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-deep);
+    }
+
+    .memo-saved {
+      font-size: 11.5px;
+      color: #2f855a;
+      font-weight: 600;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    .memo-saved.show {
+      opacity: 1;
+    }
+
+    .memo-input {
+      width: 100%;
+      min-height: 64px;
+      border: 1px solid #e2d9c3;
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text);
+      background: #ffffff;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+
+    .group-modal-notice {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #edf5f0;
+      border: 1px solid #cce0d4;
+      color: var(--accent-deep);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .group-modal-recopy {
+      flex-shrink: 0;
+      border: 1px solid var(--accent);
+      background: #ffffff;
+      color: var(--accent-deep);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .group-modal-body {
+      background: #faf7f0;
+      border: 1px solid #e6dec8;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--text);
+      white-space: pre-wrap;
+      word-break: keep-all;
+      max-height: 55vh;
+      overflow-y: auto;
+      margin-bottom: 12px;
+    }
+
+    .group-copy-btn {
+      margin: 4px 0 18px;
+      width: 100%;
+      border: 1.5px solid var(--accent);
+      background: linear-gradient(135deg, #f2f7f4 0%, #e7f0ea 100%);
+      color: var(--accent-deep);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 14px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-shadow: 0 2px 8px rgba(44, 85, 69, 0.08);
+    }
+
+    .group-copy-btn:active {
+      background: #e2e8f0;
+    }
+
+    .card-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #ede6d6;
+      position: relative;
+    }
+
+    .card-top-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .card-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .mini-tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      height: 28px;
+      padding: 0 9px;
+      border-radius: 999px;
+      border: 1px solid #dfd7c4;
+      background: #faf7f0;
+      color: #475569;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .mini-tool-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .mini-tool-btn.playing {
+      background: #b45309;
+      border-color: #b45309;
+      color: #ffffff;
+    }
+
+    .mini-popover {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: 36px;
+      z-index: 30;
+      background: #ffffff;
+      border: 1px solid #dfd7c4;
+      border-radius: 12px;
+      padding: 6px;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.14);
+      gap: 4px;
+    }
+
+    .mini-popover.open {
+      display: flex;
+    }
+
+    .pop-opt {
+      border: none;
+      background: #f5f2e9;
+      color: #475569;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .pop-opt.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .card-settings-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      padding: 8px 10px;
+      margin: -4px 0 14px;
+      border-radius: 12px;
+      background: #f6f2e8;
+      border: 1px solid #e7dfc8;
+    }
+
+    .tts-play-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+    }
+
+    .tts-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 14px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: #f5f2e9;
+      border: 1px solid #e6dec8;
+    }
+
+    .tts-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tts-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: none;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .tts-btn.playing {
+      background: #b45309;
+    }
+
+    .tts-stop {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-sub);
+      border-radius: 999px;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: none;
+    }
+
+    .tts-stop.visible {
+      display: inline-block;
+    }
+
+    .tts-rate-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .tts-rate-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-sub);
+      border-radius: 999px;
+      padding: 4px 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .tts-rate-btn.active {
+      background: var(--accent-deep);
+      color: #ffffff;
+      border-color: var(--accent-deep);
+    }
+
+    .font-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .font-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sub);
+      white-space: nowrap;
+    }
+
+    .font-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .font-btn {
+      border: none;
+      background: transparent;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-sub);
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .font-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Font scale modifiers on #devotionalCard */
+    .card .day-title { font-size: 20px; }
+    .card .verse-text { font-size: 14.5px; }
+    .card .section-body { font-size: 14.5px; }
+    .card .quote-highlight { font-size: 13.5px; }
+    .card .question-list li { font-size: 14px; }
+    .card .prayer-box { font-size: 14px; }
+
+    .card.fs-lg .day-title { font-size: 25px; }
+    .card.fs-lg .verse-text { font-size: 18.5px; }
+    .card.fs-lg .section-body { font-size: 19px; }
+    .card.fs-lg .quote-highlight { font-size: 17px; }
+    .card.fs-lg .question-list li { font-size: 18px; }
+    .card.fs-lg .prayer-box { font-size: 18px; }
+
+    .card.fs-xl .day-title { font-size: 33px; }
+    .card.fs-xl .verse-text { font-size: 26px; }
+    .card.fs-xl .section-body { font-size: 27px; }
+    .card.fs-xl .quote-highlight { font-size: 24px; }
+    .card.fs-xl .question-list li { font-size: 25.5px; }
+    .card.fs-xl .prayer-box { font-size: 25.5px; }
+
+    .day-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.38;
+      margin-bottom: 14px;
+    }
+
+    /* Video Box for Sunday */
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #111;
+      margin-bottom: 14px;
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-thumb-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding-top: 56.25%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #1a1f1c;
+      margin-bottom: 14px;
+      text-decoration: none;
+    }
+
+    .video-thumb-link img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.88;
+    }
+
+    .video-thumb-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.35);
+      color: #ffffff;
+    }
+
+    .video-play-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(217, 45, 32, 0.92);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      padding-left: 3px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .video-thumb-caption {
+      font-size: 13px;
+      font-weight: 700;
+      background: rgba(0, 0, 0, 0.55);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    /* Scripture Box */
+    .verse-box {
+      background: var(--gold-bg);
+      border-left: 3.5px solid var(--gold);
+      border-radius: 0 12px 12px 0;
+      padding: 13px 14px;
+      margin-bottom: 18px;
+    }
+
+    .verse-ref {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .verse-text {
+      font-size: 18px;
+      color: #2d2922;
+      line-height: 1.68;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 22px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-label {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-body {
+      font-size: 18.5px;
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .quote-highlight {
+      margin-top: 12px;
+      padding: 13px 15px;
+      background: var(--surface-soft);
+      border-radius: 10px;
+      font-size: 16.5px;
+      color: #363c38;
+      font-weight: 600;
+    }
+
+    .question-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .question-list li {
+      background: #f8f9f7;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      font-size: 17.5px;
+      line-height: 1.62;
+    }
+
+    .prayer-box {
+      background: var(--accent-light);
+      border-radius: 12px;
+      padding: 16px 16px;
+      font-size: 17.5px;
+      color: #1d3b2f;
+      line-height: 1.7;
+    }
+
+    /* 이번 주 예배 찬양 · 찬송가 */
+    .worship-part {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sub);
+      margin: 2px 0 0;
+    }
+
+    .worship-part:first-child {
+      margin-top: 0;
+    }
+
+    .worship-sub {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      margin: -2px 0 8px;
+    }
+
+    .worship-hymn-no {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-sub);
+    }
+
+    .worship-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .worship-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      width: 100%;
+      text-align: left;
+      background: #f8f9f7;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-family: inherit;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .worship-item.active {
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .worship-badge {
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      color: #ffffff;
+      letter-spacing: -0.2px;
+    }
+
+    .worship-badge.praise {
+      background: #2c5545;
+    }
+
+    .worship-badge.hymn {
+      background: #a67c37;
+    }
+
+    .worship-title {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.35;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    .worship-time {
+      margin-left: auto;
+      flex-shrink: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-sub);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px 7px;
+    }
+
+    .worship-item.active .worship-time {
+      color: var(--accent-deep);
+      border-color: #c9ddd3;
+    }
+
+    .worship-player {
+      display: none;
+      margin-top: 10px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #111;
+    }
+
+    .worship-player.open {
+      display: block;
+    }
+
+    .card.fs-lg .worship-title {
+      font-size: 17.5px;
+    }
+
+    .card.fs-xl .worship-title {
+      font-size: 19px;
+    }
+
+    /* 예배 안내 */
+    .slogan-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      box-sizing: border-box;
+      gap: 7px;
+      margin: 2px 0 12px;
+      padding: 6px 12px;
+      border: 1px solid rgba(217, 178, 111, 0.42);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      font-size: clamp(10px, 2.85vw, 12px);
+      line-height: 1.3;
+      letter-spacing: -0.2px;
+      white-space: nowrap;
+      text-align: center;
+      color: #f2e8d3;
+    }
+
+    .slogan-line .dot {
+      flex: 0 0 auto;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #d9b26f;
+    }
+
+    .slogan-line b {
+      font-weight: 700;
+      color: #f6dfae;
+    }
+
+    /* 주일 설교 말씀 이북 (PDF) */
+    .ebook-card {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      padding: 13px 14px;
+      border: 1px solid #ece3d0;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #fffdf8 0%, #f8f3e7 100%);
+      box-shadow: 0 1px 2px rgba(31, 36, 33, 0.03);
+    }
+
+    .ebook-cover {
+      flex: 0 0 auto;
+      display: block;
+      width: 88px;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid #e6dcc4;
+      box-shadow: 0 6px 16px rgba(31, 36, 33, 0.16), 0 1px 0 rgba(255, 255, 255, 0.9) inset;
+      background: #fbf7ee;
+      transition: transform 0.16s ease;
+    }
+
+    .ebook-cover:active {
+      transform: scale(0.98);
+    }
+
+    .ebook-cover img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .ebook-info {
+      min-width: 0;
+    }
+
+    .ebook-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #ffffff;
+      background: linear-gradient(180deg, #b8934f, #a67c37);
+      border-radius: 999px;
+      padding: 2.5px 9px;
+      margin-bottom: 7px;
+      letter-spacing: 0.1px;
+    }
+
+    .ebook-title {
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.38;
+      color: var(--text);
+      letter-spacing: -0.3px;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+
+    .ebook-meta {
+      margin-top: 6px;
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: var(--text-sub);
+    }
+
+    .ebook-meta .sep {
+      color: #d3bd8e;
+      margin: 0 5px;
+    }
+
+    .ebook-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-top: 11px;
+    }
+
+    .ebook-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 46px;
+      padding: 0 10px;
+      border-radius: 13px;
+      border: 1px solid #ded4be;
+      background: #fffdf8;
+      color: var(--accent-deep, #2c5545);
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+      letter-spacing: -0.2px;
+    }
+
+    .ebook-btn.primary {
+      border-color: #274b3e;
+      background: linear-gradient(180deg, #35685a 0%, #2c5545 100%);
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(44, 85, 69, 0.22);
+    }
+
+    .ebook-btn:active {
+      transform: translateY(1px);
+    }
+
+    .card.fs-lg .ebook-title { font-size: 18px; }
+    .card.fs-xl .ebook-title { font-size: 19.5px; }
+
+    /* YouTube Link Button */
+    .yt-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      width: 100%;
+      text-decoration: none;
+      background: #fff5f5;
+      border: 1.5px solid #e8b4ae;
+      border-radius: 12px;
+      padding: 14px 15px;
+      color: #8f2419;
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 14px;
+    }
+
+    .yt-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .yt-dot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 20px;
+      border-radius: 6px;
+      background: #d92d20;
+      color: #ffffff;
+      font-size: 10px;
+      flex-shrink: 0;
+    }
+
+    .weekday-video-trigger {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+      padding: 0;
+      margin: 0;
+      cursor: pointer;
+      background: #111;
+      overflow: hidden;
+      font-family: inherit;
+    }
+
+    .weekday-video-trigger img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .weekday-video-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.25) 0%, rgba(15, 23, 42, 0.72) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .weekday-play-circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--accent-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      padding-left: 3px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .weekday-clip-badge {
+      background: rgba(15, 23, 42, 0.78);
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.25);
+      max-width: 92%;
+    }
+
+    .inline-yt-wrap {
+      display: none;
+      margin-top: 12px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #111;
+      border: 1px solid var(--border);
+    }
+
+    .inline-yt-wrap.open {
+      display: block;
+    }
+
+    .inline-yt-frame {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+    }
+
+    .inline-yt-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .inline-yt-fallback {
+      display: flex;
+      justify-content: flex-end;
+      padding: 6px 10px;
+      background: #1a1a1a;
+    }
+
+    .inline-yt-fallback a {
+      color: #e2e8f0;
+      font-size: 12px;
+      text-decoration: none;
+    }
+
+    .yt-time {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      font-weight: 500;
+      white-space: nowrap;
+      margin-left: auto;
+    }
+
+    /* Bottom Action Bar */
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      z-index: 20;
+    }
+
+    .bottom-inner {
+      max-width: 540px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 8px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 12px;
+      padding: 13px 12px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary.completed {
+      background: #2f855a;
+    }
+
+    .btn-secondary {
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 82px;
+      transform: translateX(-50%) translateY(12px);
+      background: rgba(31, 36, 33, 0.92);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 30;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Share Preview Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 22, 20, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 40;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 440px;
+      max-height: 90vh;
+      background: var(--surface);
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
+    }
+
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .modal-close {
+      border: none;
+      background: var(--surface-soft);
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      font-size: 16px;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .modal-img-wrap {
+      overflow-y: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #f3f1eb;
+      max-height: 58vh;
+    }
+
+    .modal-img-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .modal-link-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #d92d20;
+      border: none;
+      border-radius: 12px;
+      padding: 14px 14px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-top">
+        <div class="church-brand">
+          <span class="brand-lockup"><em>위드어스</em><i>중앙교회</i></span>
+          <span>주일 말씀 묵상</span>
+        </div>
+        <button type="button" class="cal-toggle-btn" id="calToggleBtn">📅 월간 캘린더</button>
+      </div>
+      <div class="slogan-line"><span class="dot"></span><span>기독교한국침례회 · 주일예배 오전 11:00 · 신갈동</span></div>
+      <h1 class="sermon-title" id="headerTitle">"기념물이 되게 하신 향로"</h1>
+      <div class="sermon-meta" id="headerMeta"></div>
+      <div class="progress-wrap">
+        <div class="progress-top">
+          <span>이번 주 묵상 진행률 (월~토)</span>
+          <strong id="progressText">0 / 6일 완료</strong>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="day-tabs" id="dayTabs" aria-label="주간 날짜 선택"></nav>
+
+    <main class="card" id="devotionalCard"></main>
+
+    <footer class="church-footer">
+      <div class="footer-lockup">
+        <span class="denom">기독교한국침례회</span>
+        <span class="mark"><em>위드어스</em><i>중앙교회</i></span>
+      </div>
+      <div class="footer-info">
+        <div>경기도 용인시 기흥구 신정로41번길 52-12 (신갈동)</div>
+        <div>연락처 <a href="tel:031-274-7575">031-274-7575</a></div>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link-btn" href="https://www.youtube.com/@%EC%9C%84%EB%93%9C%EC%96%B4%EC%8A%A4%EC%A4%91%EC%95%99%EA%B5%90%ED%9A%8C">교회 유튜브</a>
+        <a class="footer-link-btn" href=https://midiro70.github.io/withus-qt/>묵상 웹앱 주소</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="bottom-bar">
+    <div class="bottom-inner">
+      <button class="btn btn-primary" id="completeBtn" type="button"></button>
+      <button class="btn btn-secondary" id="shareBtn" type="button">카톡 · 링크 공유</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="modal-backdrop" id="groupModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="groupModalTitle">
+      <div class="modal-top">
+        <span class="modal-title" id="groupModalTitle">📋 소그룹 나눔지 복사됨</span>
+        <button type="button" class="modal-close" id="groupModalClose" aria-label="닫기">×</button>
+      </div>
+      <div class="group-modal-body" id="groupModalBody"></div>
+      <div class="group-modal-notice">
+        <span>✓ 내용이 복사되었습니다. 카카오톡 등 원하는 곳에 바로 붙여넣기 하세요.</span>
+        <button type="button" class="group-modal-recopy" id="groupModalCopyBtn">다시 복사</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-label="인포그래픽 공유">
+    <div class="modal-box">
+      <div class="modal-top">
+        <span class="modal-title">묵상 인포그래픽 카드</span>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="닫기">×</button>
+      </div>
+      <div class="modal-img-wrap">
+        <img id="sharePreviewImg" alt="묵상 인포그래픽 미리보기" />
+      </div>
+      <div class="share-guide-note">카톡은 이미지와 링크가 한 번에 안 붙으므로, 아래에서 <b>이미지 저장(공유)</b> 후 복사된 <b>묵상·설교 링크</b>를 카톡에 붙여넣어 주세요.</div>
+      <a class="modal-link-box" id="shareLinkBox" href="#"></a>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="downloadImgBtn">이미지 저장</button>
+        <button type="button" class="btn btn-secondary" id="copyYtLinkBtn">링크 복사</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="calModal" role="dialog" aria-modal="true" aria-label="월간 묵상 캘린더">
+    <div class="modal-box cal-modal-box">
+      <div class="modal-top">
+        <span class="modal-title">📅 월간 묵상 캘린더</span>
+        <button type="button" class="modal-close" id="calModalCloseBtn" aria-label="닫기">×</button>
+      </div>
+      <div class="cal-header">
+        <div class="cal-month" id="calMonthLabel"></div>
+        <div class="cal-nav">
+          <button type="button" id="calPrevBtn" aria-label="이전 달">‹</button>
+          <button type="button" id="calNextBtn" aria-label="다음 달">›</button>
+        </div>
+      </div>
+      <div class="cal-weekdays">
+        <div class="sun">일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="cal-legend">
+        <span class="legend-item"><span class="legend-dot" style="background: var(--sunday);"></span>주일 설교</span>
+        <span class="legend-item"><span class="legend-dot" style="background: var(--gold);"></span>매일 묵상</span>
+        <span class="legend-item"><span class="legend-dot" style="background: #2f855a;"></span>완료</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "withus_qt_completed_dates_v2";
+    const FONT_KEY = "withus_qt_font_size_v1";
+    let fontSizeMode = localStorage.getItem(FONT_KEY) || "md";
+    const TTS_RATE_KEY = "withus_qt_tts_rate_v1";
+    let ttsRate = Number(localStorage.getItem(TTS_RATE_KEY) || "1");
+    if (![0.5, 0.75, 1, 1.25, 1.5].includes(ttsRate)) ttsRate = 1;
+    let ttsState = "idle"; // idle | playing | paused
+    let ttsChunks = [];
+    let ttsChunkIdx = 0;
+    let ttsToken = 0; // 이전 낭독의 onend/onerror가 새 낭독 상태를 덮어쓰지 않게 하는 토큰
+    const STAR_KEY = "withus_qt_starred_dates_v1";
+    const MEMO_KEY = "withus_qt_memos_v1";
+    let starredDates = [];
+    let memoMap = {};
+    try { starredDates = JSON.parse(localStorage.getItem(STAR_KEY) || "[]"); } catch {}
+    try { memoMap = JSON.parse(localStorage.getItem(MEMO_KEY) || "{}"); } catch {}
+
+    // 주차별 데이터 (매주 일요일 설교 + 월~토 6일 묵상)
+    const WEEKS = [
+  {
+    "id": "2026-11-22",
+    "sundayDate": "2026-11-22",
+    "title": "마지막 때와 징조",
+    "scripture": "마가복음 13:1-13",
+    "preacher": "유기호 목사",
+    "videoId": "myA671p2yOM",
+    "sermonStartSec": 2489,
+    "ebookPdf": "pdfs/2026-11-22.pdf?v=1",
+    "ebookCover": "pdfs/2026-11-22-cover.png",
+    "ebookPages": 32,
+    "sundaySummary": "설교는 '시작이 있으면 끝이 있다'는 말에서 출발합니다. 예수님은 화려한 헤롯 성전을 보며 돌 하나도 남지 않으리라 하셨고, 감람산에 앉아 네 제자의 질문에 마지막 때의 징조를 세 가지로 말씀하십니다. 거짓 선지자의 미혹, 전쟁과 재난, 성도에 대한 핍박입니다. 그러나 셋 다 끝이 아니라 시작입니다. 세상의 끝은 전쟁이나 지진이 아니라 천군과 함께 오시는 주님의 임하심으로 옵니다. 이번 한 주(월~토)는 그 징조들 가운데서 어떻게 깨어 있고 어떻게 견딜 것인지를 매일 묵상합니다.",
+    "sundayOutline": [
+      "1. 시작이 있으면 끝이 있다 (전 3:1-11) — 기한을 보게 하심으로 영원을 사모하는 마음을 주셨습니다",
+      "2. 세 가지 징조 (막 13:5-11) — 미혹, 전쟁과 재난, 그리고 성도에게 오는 핍박",
+      "3. 끝까지 견디는 자 (막 13:13) — 세상의 끝은 주님이 끝내신다. 두려움이 아니라 소망으로 깨어 있으라"
+    ],
+    "worshipSongs": [
+      {
+        "type": "찬양",
+        "title": "정결한 마음 주시옵소서",
+        "startSec": 39,
+        "timeLabel": "0:39",
+        "part": "설교 전"
+      },
+      {
+        "type": "찬양",
+        "title": "주님 뜻대로 살기로 했네",
+        "startSec": 463,
+        "timeLabel": "7:43",
+        "part": "설교 전"
+      },
+      {
+        "type": "찬양",
+        "title": "주의 말씀은 영원해",
+        "startSec": 956,
+        "timeLabel": "15:56",
+        "part": "설교 전"
+      },
+      {
+        "type": "찬양",
+        "title": "우리 살아가는 모든 날들이",
+        "startSec": 1260,
+        "timeLabel": "21:00",
+        "part": "설교 전"
+      },
+      {
+        "type": "찬양",
+        "title": "어제나 오늘도",
+        "startSec": 1504,
+        "timeLabel": "25:04",
+        "part": "설교 전"
+      },
+      {
+        "type": "찬양",
+        "title": "나의 소망되신 주",
+        "startSec": 1561,
+        "timeLabel": "26:01",
+        "part": "설교 전"
+      },
+      {
+        "type": "찬양",
+        "title": "모든 시선을 주님께",
+        "startSec": 1721,
+        "timeLabel": "28:41",
+        "part": "설교 전"
+      }
+    ],
+    "days": [
+      {
+        date: "2026-11-23",
+        dow: "월",
+        "label": "11/23 (월)",
+        "title": "시작이 있으면 끝이 있다",
+        "verseRef": "전도서 3:1-2, 11",
+        "verseText": "범사에 기한이 있고 천하 만사가 다 때가 있나니 … 하나님이 모든 것을 지으시되 때를 따라 아름답게 하셨고 또 사람들에게는 영원을 사모하는 마음을 주셨느니라",
+        "summary": "설교는 '시작이 있으면 끝이 있다'는 말에서 출발합니다. 솔로몬은 범사에 기한이 있다고 했고, 그 끝은 부정적이지 않습니다. 해가 지면 잠자고 쉬는 것처럼 끝은 안식입니다. 하나님은 모든 것을 때를 따라 아름답게 지으시고, 그 기한을 보게 하심으로 사람에게 영원을 사모하는 마음을 주셨습니다. 그래서 신앙은 영원한 부활과 천국 소망을 붙드는 삶입니다.",
+        "quote": "설교 핵심: \"끝은 부정적인 것만이 아닙니다. 끝은 쉼과 안식을 주는 축복이기도 합니다.\"",
+        "questions": [
+          "오늘 내가 붙들고 있는 '끝나지 않을 것'과 '반드시 끝날 것'은 각각 무엇인가요?"
+        ],
+        "action": "하루의 끝에 5분을 내어, 오늘 하루를 '때'로 받아들이고 감사 한 가지를 적어 두기.",
+        "prayer": "주님, 모든 일에 기한을 정하시고 때를 따라 아름답게 지으신 하나님을 인정합니다. 오늘의 수고에 끝과 쉼을 주심을 감사하며, 영원한 것을 사모하는 마음으로 하루를 살게 하소서. 아멘.",
+        "timestampSec": 2499,
+        "timestampLabel": "41:39 첫째, 때가 있다"
+      },
+      {
+        date: "2026-11-24",
+        dow: "화",
+        "label": "11/24 (화)",
+        "title": "돌 위에 돌 하나도 남지 않으리",
+        "verseRef": "마가복음 13:1-2",
+        "verseText": "예수께서 이르시되 네가 이 큰 건물들을 보느냐 돌 하나도 돌 위에 남지 않고 다 무너뜨려지리라 하시니라",
+        "summary": "제자는 화려한 성전을 자랑했고, 예수님은 그 성전이 무너질 것을 말씀하셨습니다. 헤롯 대왕이 BC 19년에 시작해 50년 넘게 지은 성전은 축구장 스무 개 규모였고, 주춧돌 하나가 7.3m에 이르렀으며 황금과 귀한 돌로 덮여 있었습니다. 그러나 사람의 손으로 지은 화려함은 AD 70년 로마 디도에 의해 돌 하나도 남지 않고 무너졌습니다. 사람이 자랑하는 것은 무너지고 말씀만 남습니다.",
+        "quote": "설교 핵심: \"네가 이 큰 건물들을 보느냐. 돌 하나도 돌 위에 남지 않고 다 무너뜨려지리라.\"",
+        "questions": [
+          "나는 요즘 무엇을 '무너지지 않을 자랑'으로 붙들고 있나요? 그 자리에 말씀이 서 있나요?"
+        ],
+        "action": "오늘 내가 의지하고 있는 것 하나(성과·사람·규모)를 적어 보고, 그 아래에 말씀 한 구절을 세워 보기.",
+        "prayer": "주님, 오늘도 무너지지 않을 것을 붙들고 살아갑니다. 화려함이 아니라 주님의 말씀 위에 서게 하시고, 무너진 자리에서도 말씀만 남게 하소서. 아멘.",
+        "timestampSec": 2827,
+        "timestampLabel": "47:07 성전과 제자의 질문"
+      },
+      {
+        date: "2026-11-25",
+        dow: "수",
+        "label": "11/25 (수)",
+        "title": "미혹을 받지 않도록 주의하라",
+        "verseRef": "마가복음 13:5-6",
+        "verseText": "예수께서 이르시되 너희가 사람의 미혹을 받지 않도록 주의하라 많은 사람이 내 이름으로 와서 이르되 내가 그니라 하며 많은 사람을 미혹하겠음이라",
+        "summary": "첫째 징조는 거짓 선지자의 미혹입니다. 유혹은 달콤하고 매력적인 것으로 마음을 혹하게 하는 것이고, 미혹은 거짓과 속임수로 판단력을 흐려 진리에서 벗어나게 하는 것입니다. 그 대상은 이미 믿는 사람, 곧 택하신 자입니다(마 24:24). 마귀는 자기 때가 얼마 남지 않은 줄 알고 있다고 성경은 말합니다(계 12:12). 그래서 할 수만 있으면 택하신 자를 미혹하려 합니다. 재림은 모든 사람이 동시에 볼 수 있게 오십니다.",
+        "quote": "설교 핵심: \"할 수만 있으면 택하신 자들을 미혹하리라. 거짓 선지자들의 타겟은 이미 믿는 사람입니다.\"",
+        "questions": [
+          "최근 내 마음을 혹하게 만든 '그럴듯한 말'은 무엇이었고, 나는 그것을 말씀에 비추었나요?"
+        ],
+        "action": "오늘 들리는 종말·예언 콘텐츠 하나를 흘려보내고, 대신 성경 한 장을 직접 읽기.",
+        "prayer": "주님, 달콤함과 그럴듯함에 흔들리지 않게 하시고, 거짓과 진리를 분별하는 영의 귀를 주소서. 오직 예수 그리스도만 주님으로 고백하게 하소서. 아멘.",
+        "timestampSec": 3149,
+        "timestampLabel": "52:29 첫째 징조, 미혹"
+      },
+      {
+        date: "2026-11-26",
+        dow: "목",
+        "label": "11/26 (목)",
+        "title": "난리와 난리의 소문",
+        "verseRef": "마가복음 13:7-8",
+        "verseText": "난리와 난리의 소문을 들을 때에 두려워하지 말라 이런 일이 있어야 하되 아직 끝은 아니니라 민족이 민족을, 나라가 나라를 대적하여 일어나겠고 곳곳에 지진이 있으며 기근이 있으리니 이는 재난의 시작이니라",
+        "summary": "둘째 징조는 전쟁과 재난입니다. 전쟁과 지진과 기근이 끊이지 않지만 예수님은 '아직 끝은 아니다, 재난의 시작'이라 하셨습니다. 세상의 끝은 전쟁이나 자연재해로 오지 않고, 천군 천사와 함께 오시는 주님의 임하심으로 끝납니다. 그러므로 두려워하지 말고, 재난의 소문이 아니라 재난의 주관자를 보아야 합니다. 복음이 땅 끝까지 증거되어야 주님이 오신다고 약속하셨습니다.",
+        "quote": "설교 핵심: \"이런 일이 있어야 하되 아직 끝은 아니니라. 이것은 재난의 시작에 불과합니다.\"",
+        "questions": [
+          "요즈음 뉴스 앞에서 나는 두려움으로 흔들립니까, 아니면 재난조차 다스리시는 주님을 바라봅니까?"
+        ],
+        "action": "오늘 뉴스 보는 시간을 10분으로 줄이고, 그 시간을 기도로 바꾸기.",
+        "prayer": "주님, 전쟁과 재난의 소문 앞에서 겁먹은 내 마음을 붙드시고, 이 모든 일을 다스리시는 주님을 바라보게 하소서. 복음이 끝까지 증거되고 주님이 오실 그날을 소망하게 하소서. 아멘.",
+        "timestampSec": 3527,
+        "timestampLabel": "58:47 둘째 징조, 전쟁과 재난"
+      },
+      {
+        date: "2026-11-27",
+        dow: "금",
+        "label": "11/27 (금)",
+        "title": "증거가 되려 함이라",
+        "verseRef": "마가복음 13:9-11",
+        "verseText": "너희는 스스로 조심하라 사람들이 너희를 공회에 넘겨 주겠고 … 나로 말미암아 너희가 권력자들과 임금들 앞에 서리니 이는 그들에게 증거가 되려 함이라",
+        "summary": "셋째 징조는 성도에게 오는 핍박입니다. 예루살렘 초대교회는 추방과 고난을 겪었고, 사도 바울은 공회와 총독과 아그립바 왕, 마침내 황제 앞에서 변론했습니다. 그 자리는 재난이 아니라 증거의 자리였습니다. 오픈도어가 발표한 2026년 세계 기독교 박해 지수에 따르면 3억 8,890만 명, 곧 일곱 명 중 한 명이 믿음 때문에 핍박받고 있으며 가장 심한 나라는 북한입니다. 그 자리에서 무엇을 말할지 미리 염려하지 말라 하십니다. 성령이 할 말을 주십니다.",
+        "quote": "설교 핵심: \"이는 그들에게 증거가 되게 하려 함이라. 핍박의 자리는 증거의 자리입니다.\"",
+        "questions": [
+          "내가 '손해'라 여겼던 자리가 실은 누군가에게 증거하는 자리였던 적이 있나요?"
+        ],
+        "action": "오늘 믿음을 숨기게 만드는 자리 하나에서, 짧은 한 문장으로 신앙을 밝히기.",
+        "prayer": "주님, 좁은 길을 걷는 성도들을 붙드시고, 핍박의 자리에서 할 말을 허락하소서. 두려워 도망하지 않게 하시고, 그 자리에서 주님이 증거되게 하소서. 아멘.",
+        "timestampSec": 3920,
+        "timestampLabel": "1:05:20 셋째 징조, 핍박"
+      },
+      {
+        date: "2026-11-28",
+        dow: "토",
+        "label": "11/28 (토)",
+        "title": "끝까지 견디는 자",
+        "verseRef": "마가복음 13:12-13",
+        "verseText": "또 너희가 내 이름으로 말미암아 모든 사람에게 미움을 받을 것이나 끝까지 견디는 자는 구원을 받으리라",
+        "summary": "설교는 지구 종말 시계를 소개합니다. 노벨상 수상자와 과학자·정치 지도자들이 해마다 측정해 발표하는데, 2026년 1월 발표 기준 자정까지 85초가 남았습니다. 전쟁과 핵, 기후에 이어 AI의 오용까지 더해져 그 시간은 매년 짧아집니다. 그러나 우리는 압니다. 세상은 그 시계대로 끝나지 않고 예수님이 오셔서 끝내십니다. 마지막 때는 두려움으로 계산하는 때가 아니라 깨어 있는 때입니다. 끝까지 견디는 자에게 구원이 약속되었습니다.",
+        "quote": "설교 핵심: \"이 세상은 영원하지 않습니다. 오직 영원한 것은 주님의 나라, 예수 그리스도의 생명입니다.\"",
+        "questions": [
+          "이번 한 주를 지나며, '깨어 있음'이 내 하루의 어디에서 드러났나요?"
+        ],
+        "action": "내일 주일예배에 10분 일찍 도착해 기도회(10:50)로 이번 주를 마무리하기.",
+        "prayer": "주님, 깨어 있게 하시고 두려움으로가 아니라 소망으로 이 세상을 지나게 하소서. 끝까지 견디는 믿음으로 주님이 오실 그날을 기다리게 하소서. 아멘.",
+        "timestampSec": 4513,
+        "timestampLabel": "1:15:13 지구 종말 시계와 깨어 있음"
+      }
+    ]
+  }
+];
+
+    // 날짜 -> { weekIdx, type: 'sunday' | 'day', dayIdx } 매핑
+    const DATE_MAP = {};
+    WEEKS.forEach((w, wIdx) => {
+      DATE_MAP[w.sundayDate] = { weekIdx: wIdx, type: "sunday" };
+      w.days.forEach((d, dIdx) => {
+        DATE_MAP[d.date] = { weekIdx: wIdx, type: "day", dayIdx: dIdx };
+      });
+    });
+
+    function formatYMD(dt) {
+      const y = dt.getFullYear();
+      const m = String(dt.getMonth() + 1).padStart(2, "0");
+      const d = String(dt.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    function getInitialSelectedDate() {
+      const todayStr = formatYMD(new Date());
+      if (DATE_MAP[todayStr]) return todayStr;
+      // 오늘 날짜에 데이터가 없으면 가장 최근 주차의 마지막 유효일(또는 토요일/오늘 요일) 선택
+      const latest = WEEKS[WEEKS.length - 1];
+      return latest.days[latest.days.length - 1].date;
+    }
+
+    function loadCompleted() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveCompleted(list) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      } catch {}
+    }
+
+    let selectedDate = getInitialSelectedDate();
+    let calYear = Number(selectedDate.slice(0, 4));
+    let calMonth = Number(selectedDate.slice(5, 7)) - 1; // 0-indexed
+    let completedDates = loadCompleted();
+
+    function openCalendarModal() {
+      calYear = Number(selectedDate.slice(0, 4));
+      calMonth = Number(selectedDate.slice(5, 7)) - 1;
+      renderCalendar();
+      document.getElementById("calModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeCalendarModal() {
+      document.getElementById("calModal").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    function selectDate(dateStr) {
+      if (!DATE_MAP[dateStr]) return;
+      selectedDate = dateStr;
+      calYear = Number(dateStr.slice(0, 4));
+      calMonth = Number(dateStr.slice(5, 7)) - 1;
+      closeCalendarModal();
+      render();
+    }
+
+    function renderCalendar() {
+      document.getElementById("calMonthLabel").textContent = `${calYear}년 ${calMonth + 1}월`;
+
+      const firstDay = new Date(calYear, calMonth, 1).getDay();
+      const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+      const grid = document.getElementById("calGrid");
+
+      let html = "";
+      for (let i = 0; i < firstDay; i++) {
+        html += `<div class="cal-cell"></div>`;
+      }
+
+      for (let day = 1; day <= daysInMonth; day++) {
+        const dateStr = `${calYear}-${String(calMonth + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+        const entry = DATE_MAP[dateStr];
+        const isSun = entry && entry.type === "sunday";
+        const isDone = completedDates.includes(dateStr);
+        const isSel = dateStr === selectedDate;
+
+        const classes = [
+          "cal-cell",
+          entry ? "has-data" : "",
+          isSun ? "is-sunday" : "",
+          isDone ? "completed" : "",
+          isSel ? "selected" : ""
+        ].filter(Boolean).join(" ");
+
+        html += `
+          <button type="button" class="${classes}" ${entry ? `data-date="${dateStr}"` : "disabled"}>
+            <span>${day}</span>
+            <span class="cal-dot"></span>
+          </button>
+        `;
+      }
+
+      grid.innerHTML = html;
+      grid.querySelectorAll("button[data-date]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectDate(btn.dataset.date);
+        });
+      });
+    }
+
+    function buildWorshipSection(week) {
+      const songs = week.worshipSongs || [];
+      if (!songs.length) return "";
+      let rows = "";
+      let lastPart = "";
+      songs.forEach((s, idx) => {
+        if (s.part && s.part !== lastPart) {
+          rows += `<div class="worship-part">${s.part}</div>`;
+          lastPart = s.part;
+        }
+        const badgeCls = s.type === "찬송가" ? "hymn" : "praise";
+        const titleHtml = s.hymnNo
+          ? `${s.title} <span class="worship-hymn-no">${s.hymnNo}</span>`
+          : s.title;
+        rows += `
+          <button type="button" class="worship-item" data-song-idx="${idx}">
+            <span class="worship-badge ${badgeCls}">${s.type}</span>
+            <span class="worship-title">${titleHtml}</span>
+            <span class="worship-time">${s.timeLabel}</span>
+          </button>`;
+      });
+      const dateLabel = week.sundayDate.replace(/-/g, ".");
+      return `
+        <div class="section">
+          <div class="section-label">🎵 이번 주 예배 찬양 · 찬송가</div>
+          <div class="worship-sub">${dateLabel} 주일예배 · 누르면 해당 구간부터 바로 재생됩니다</div>
+          <div class="worship-list">${rows}</div>
+          <div class="worship-player" id="worshipPlayer"></div>
+        </div>
+      `;
+    }
+
+    function buildEbookSection(week) {
+      if (!week.ebookPdf) return "";
+      const cover = week.ebookCover || week.ebookPdf.replace(/\.pdf$/, "-cover.png");
+      const dateLabel = week.sundayDate.replace(/-/g, ".");
+      const fileName = `위드어스중앙교회_주일설교_이북_${week.sundayDate.replace(/-/g, "")}.pdf`;
+      const pages = week.ebookPages ? ` · ${week.ebookPages}쪽` : "";
+      return `
+        <div class="section">
+          <div class="section-label">📖 주일 설교 말씀 이북 (PDF)</div>
+          <div class="worship-sub">${dateLabel} 주일예배 · 「${week.title}」 묵상 소책자</div>
+          <div class="ebook-card">
+            <a class="ebook-cover" href="${week.ebookPdf}" target="_blank" rel="noopener" aria-label="이북 표지 크게 보기">
+              <img src="${cover}" alt="${week.title} 이북 표지" loading="lazy" />
+            </a>
+            <div class="ebook-info">
+              <span class="ebook-badge">이북</span>
+              <div class="ebook-title">${week.title}</div>
+              <div class="ebook-meta">${week.scripture}<span class="sep">·</span>${week.preacher}<br/>주일예배<span class="sep">·</span>묵상 소책자${pages}</div>
+            </div>
+          </div>
+          <div class="ebook-actions">
+            <a class="ebook-btn primary" href="${week.ebookPdf}" target="_blank" rel="noopener">바로 보기</a>
+            <a class="ebook-btn" href="${week.ebookPdf}" download="${fileName}">PDF 다운로드</a>
+          </div>
+        </div>
+      `;
+    }
+
+    function render() {
+      const entry = DATE_MAP[selectedDate] || { weekIdx: 0, type: "day", dayIdx: 0 };
+      const week = WEEKS[entry.weekIdx];
+
+      // Header
+      document.getElementById("headerTitle").textContent = `"${week.title}"`;
+      document.getElementById("headerMeta").innerHTML = `
+        <span>${week.scripture}</span>
+        <span>·</span>
+        <span>${week.preacher} (${week.sundayDate})</span>
+      `;
+
+      // Week Progress (Mon~Sat 6 days)
+      const weekDayDates = week.days.map(d => d.date);
+      const doneCount = weekDayDates.filter(dt => completedDates.includes(dt)).length;
+      document.getElementById("progressText").textContent = `${doneCount} / 6일 완료`;
+      document.getElementById("progressFill").style.width = `${Math.round((doneCount / 6) * 100)}%`;
+
+      // Calendar
+      renderCalendar();
+
+      // Week Strip (Sun + Mon~Sat)
+      const tabsEl = document.getElementById("dayTabs");
+      const sunActive = selectedDate === week.sundayDate ? "active" : "";
+      const sunDone = completedDates.includes(week.sundayDate) ? "completed" : "";
+      let tabsHtml = `
+        <button type="button" class="day-tab sunday-tab ${sunActive} ${sunDone}" data-date="${week.sundayDate}">
+          <span class="done-dot"></span>
+          <span class="dow">주일</span>
+          <span class="day-num">설교</span>
+        </button>
+      `;
+
+      week.days.forEach((d) => {
+        const active = selectedDate === d.date ? "active" : "";
+        const done = completedDates.includes(d.date) ? "completed" : "";
+        const shortDate = `${Number(d.date.slice(5, 7))}/${Number(d.date.slice(8, 10))}`;
+        tabsHtml += `
+          <button type="button" class="day-tab ${active} ${done}" data-date="${d.date}">
+            <span class="done-dot"></span>
+            <span class="dow">${d.dow}</span>
+            <span class="day-num">${shortDate}</span>
+          </button>
+        `;
+      });
+
+      tabsEl.innerHTML = tabsHtml;
+      tabsEl.querySelectorAll(".day-tab").forEach(btn => {
+        btn.addEventListener("click", () => selectDate(btn.dataset.date));
+      });
+
+      // Main Card
+      const cardEl = document.getElementById("devotionalCard");
+      cardEl.className = "card" + (fontSizeMode === "lg" ? " fs-lg" : fontSizeMode === "xl" ? " fs-xl" : "");
+      const fsLabelMap = { md: "가", lg: "가+", xl: "가++" };
+      const topBarHtml = (datePillHtml) => `
+        <div class="card-top-bar">
+          <div class="card-top-left">
+            ${datePillHtml}
+            <button type="button" class="mini-tool-btn ${starredDates.includes(selectedDate) ? "active" : ""}" id="starToggleBtn" aria-label="책갈피">${starredDates.includes(selectedDate) ? "★" : "☆"}</button>
+          </div>
+          <div class="card-top-actions">
+            <button type="button" class="mini-tool-btn" id="ttsPlayBtn">🔊 듣기</button>
+            <button type="button" class="mini-tool-btn" id="ttsStopBtn" style="display:none;padding:0 8px;">■</button>
+            <button type="button" class="mini-tool-btn" id="ratePopBtn">${ttsRate}x ▾</button>
+            <button type="button" class="mini-tool-btn" id="fontPopBtn">${fsLabelMap[fontSizeMode] || "가"} ▾</button>
+          </div>
+          <div class="mini-popover" id="ratePopover">
+            <button type="button" class="pop-opt tts-rate-btn" data-rate="0.5">0.5x</button>
+            <button type="button" class="pop-opt tts-rate-btn" data-rate="0.75">0.75x</button>
+            <button type="button" class="pop-opt tts-rate-btn" data-rate="1">1x</button>
+            <button type="button" class="pop-opt tts-rate-btn" data-rate="1.25">1.25x</button>
+            <button type="button" class="pop-opt tts-rate-btn" data-rate="1.5">1.5x</button>
+          </div>
+          <div class="mini-popover" id="fontPopover">
+            <button type="button" class="pop-opt font-btn ${fontSizeMode === "md" ? "active" : ""}" data-fs="md">보통 (가)</button>
+            <button type="button" class="pop-opt font-btn ${fontSizeMode === "lg" ? "active" : ""}" data-fs="lg">크게 (가+)</button>
+            <button type="button" class="pop-opt font-btn ${fontSizeMode === "xl" ? "active" : ""}" data-fs="xl">아주 크게 (가++)</button>
+          </div>
+        </div>
+      `;
+      const isDone = completedDates.includes(selectedDate);
+
+      if (entry.type === "sunday") {
+        const outlineHtml = week.sundayOutline.map(line => `<li>${line}</li>`).join("");
+        const isHttp = location.protocol === "http:" || location.protocol === "https:";
+        const embedUrl = `https://www.youtube.com/embed/${week.videoId}?start=${week.sermonStartSec}`;
+        const watchUrl = `https://www.youtube.com/watch?v=${week.videoId}&t=${week.sermonStartSec}s`;
+        const thumbUrl = `https://img.youtube.com/vi/${week.videoId}/hqdefault.jpg`;
+        const playerHtml = isHttp
+          ? `<div class="video-wrap"><iframe src="${embedUrl}" title="${week.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`
+          : `<a class="video-thumb-link" href="${watchUrl}">
+               <img src="${thumbUrl}" alt="${week.title}" />
+               <div class="video-thumb-overlay">
+                 <div class="video-play-circle">▶</div>
+                 <span class="video-thumb-caption">유튜브에서 주일 설교 보기 (41:29부터)</span>
+               </div>
+             </a>`;
+
+        cardEl.innerHTML = `
+          ${topBarHtml(`<span class="day-pill sunday">주일 · ${Number(week.sundayDate.slice(5,7))}/${Number(week.sundayDate.slice(8,10))}</span>`)}
+          <h2 class="day-title">${week.title}</h2>
+
+          ${playerHtml}
+
+          <div class="verse-box">
+            <div class="verse-ref">주일 본문 · ${week.scripture}</div>
+            <div class="verse-text">${week.preacher} · 주일예배 설교 말씀</div>
+          </div>
+
+          <div class="section">
+            <div class="section-label">📖 주일 설교 전체 요약</div>
+            <div class="section-body">${week.sundaySummary}</div>
+          </div>
+
+          <div class="section">
+            <div class="section-label">🧭 한 주간 묵상 흐름</div>
+            <ul class="question-list">${outlineHtml}</ul>
+
+            <a class="yt-btn" href="${watchUrl}">
+              <span class="yt-left">
+                <span class="yt-dot">▶</span>
+                <span>유튜브에서 전체 설교 보기</span>
+              </span>
+              <span class="yt-time">41:29부터</span>
+            </a>
+          </div>
+        `;
+      } else {
+        const item = week.days[entry.dayIdx];
+        const ytUrl = `https://www.youtube.com/watch?v=${week.videoId}&t=${item.timestampSec}s`;
+        const questionsHtml = item.questions.map(q => `<li>${q}</li>`).join("");
+
+        cardEl.innerHTML = `
+          ${topBarHtml(`<span class="day-pill">${item.label}</span>`)}
+          <h2 class="day-title">${item.title}</h2>
+
+          <div class="video-wrap" id="weekdayVideoWrap">
+            <button type="button" class="weekday-video-trigger" id="weekdayVideoTrigger" aria-label="설교 구간 재생">
+              <img src="https://i.ytimg.com/vi/${week.videoId}/hqdefault.jpg" alt="${week.title}" />
+              <div class="weekday-video-overlay">
+                <div class="weekday-play-circle">▶</div>
+                <span class="weekday-clip-badge">설교 구간 듣기 · ${item.timestampLabel}</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="verse-box">
+            <div class="verse-ref">${item.verseRef}</div>
+            <div class="verse-text">${item.verseText}</div>
+          </div>
+
+          <div class="section">
+            <div class="section-label">📖 설교 묵상</div>
+            <div class="section-body">${item.summary}</div>
+            <div class="quote-highlight">${item.quote}</div>
+
+          </div>
+
+          <div class="section">
+            <div class="section-label">💭 오늘의 묵상 질문</div>
+            <ul class="question-list">${questionsHtml}</ul>
+            <div class="memo-box">
+              <div class="memo-top">
+                <span class="memo-label">✏️ 내 묵상 한 줄 메모 (내 폰에만 저장)</span>
+                <span class="memo-saved" id="memoSavedBadge">저장됨</span>
+              </div>
+              <textarea class="memo-input" id="memoInput" placeholder="오늘 마음에 와닿은 말씀이나 결단을 짧게 적어 두세요..."></textarea>
+            </div>
+          </div>
+
+          <div class="section">
+            <div class="section-label">🌱 오늘의 실천</div>
+            <div class="section-body">${item.action}</div>
+          </div>
+
+          <div class="section">
+            <div class="section-label">🙏 짧은 기도</div>
+            <div class="prayer-box">${item.prayer}</div>
+          </div>
+
+          <button type="button" class="group-copy-btn" id="groupCopyBtn">📋 소그룹 나눔지 복사 (본문·질문·기도까지)</button>
+
+          ${buildWorshipSection(week)}
+          ${buildEbookSection(week)}
+        `;
+      }
+
+      const weekdayVideoTrigger = document.getElementById("weekdayVideoTrigger");
+      if (weekdayVideoTrigger) {
+        weekdayVideoTrigger.addEventListener("click", () => {
+          const wrap = document.getElementById("weekdayVideoWrap");
+          const dayItem = week.days[entry.dayIdx];
+          wrap.innerHTML = `<div class="video-box"><iframe src="https://www.youtube.com/embed/${week.videoId}?start=${dayItem.timestampSec}&autoplay=1&rel=0" title="${dayItem.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+        });
+      }
+
+      cardEl.querySelectorAll(".worship-item").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const song = week.worshipSongs[Number(btn.dataset.songIdx)];
+          if (!song) return;
+          cardEl.querySelectorAll(".worship-item").forEach(b => b.classList.toggle("active", b === btn));
+          const player = document.getElementById("worshipPlayer");
+          const embedUrl = `https://www.youtube.com/embed/${week.videoId}?start=${song.startSec}&autoplay=1&rel=0`;
+          player.innerHTML = `<div class="inline-yt-frame"><iframe src="${embedUrl}" title="${song.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+          player.classList.add("open");
+          player.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+      });
+
+      function stopSpeech() {
+        ttsToken += 1;
+        try {
+          if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+        } catch {}
+        ttsState = "idle";
+        ttsChunkIdx = 0;
+        updateTtsUi();
+      }
+
+      function pauseSpeech() {
+        ttsToken += 1;
+        try {
+          if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+        } catch {}
+        ttsState = "paused";
+        updateTtsUi();
+      }
+
+      function updateTtsUi() {
+        const playBtn = document.getElementById("ttsPlayBtn");
+        const stopBtn = document.getElementById("ttsStopBtn");
+        const ratePopBtn = document.getElementById("ratePopBtn");
+        if (!playBtn || !stopBtn) return;
+        if (ttsState === "playing") {
+          playBtn.textContent = "⏸ 정지";
+          playBtn.classList.add("playing");
+          stopBtn.style.display = "inline-flex";
+        } else if (ttsState === "paused") {
+          playBtn.textContent = "▶ 이어";
+          playBtn.classList.remove("playing");
+          stopBtn.style.display = "inline-flex";
+        } else {
+          playBtn.textContent = "🔊 듣기";
+          playBtn.classList.remove("playing");
+          stopBtn.style.display = "none";
+        }
+        if (ratePopBtn) ratePopBtn.textContent = `${ttsRate}x ▾`;
+        document.querySelectorAll(".tts-rate-btn[data-rate]").forEach(b => {
+          b.classList.toggle("active", Number(b.dataset.rate) === ttsRate);
+        });
+      }
+
+      function formatBibleForTts(text) {
+        return text
+          .replace(/(\d{1,2})\/(\d{1,2})\s*\(([일월화수목금토])\)/g, '$1월 $2일 $3요일')
+          .replace(/(\d{1,2})\/(\d{1,2})/g, '$1월 $2일')
+          .replace(/(시편)\s*(\d+)\s*:\s*(\d+)(?:\s*[-~]\s*(\d+))?/g, (_, b, ch, v1, v2) =>
+            v2 ? `${b} ${ch}편 ${v1}절부터 ${v2}절` : `${b} ${ch}편 ${v1}절`
+          )
+          .replace(/([가-힣]+)\s*(\d+)\s*:\s*(\d+)(?:\s*[-~]\s*(\d+))?/g, (_, b, ch, v1, v2) =>
+            v2 ? `${b} ${ch}장 ${v1}절부터 ${v2}절` : `${b} ${ch}장 ${v1}절`
+          )
+          .replace(/(\d+)\s*:\s*(\d+)(?:\s*[-~]\s*(\d+))?/g, (_, ch, v1, v2) =>
+            v2 ? `${ch}장 ${v1}절부터 ${v2}절` : `${ch}장 ${v1}절`
+          );
+      }
+
+      function buildTtsChunks() {
+        let raw = "";
+        if (entry.type === "sunday") {
+          raw = [
+            `위드어스중앙교회 주일 설교. ${week.title}.`,
+            `본문, ${week.scripture}. ${week.preacher}.`,
+            week.sundaySummary,
+            `한 주간 묵상 흐름. ${week.sundayOutline.join(". ")}.`
+          ].join(" ");
+        } else {
+          const d = week.days[entry.dayIdx];
+          raw = [
+            `${d.label}. ${d.title}.`,
+            `오늘의 말씀, ${d.verseRef}. ${d.verseText}.`,
+            `설교 묵상. ${d.summary}`,
+            d.quote,
+            `오늘의 묵상 질문. ${d.questions.join(" ")}`,
+            `오늘의 실천. ${d.action}`,
+            `짧은 기도. ${d.prayer}`
+          ].join(" ");
+        }
+        raw = formatBibleForTts(raw);
+        return raw.split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean);
+      }
+
+      function speakFromChunk(idx) {
+        if (!("speechSynthesis" in window)) {
+          showToast("이 브라우저에서는 음성 읽기를 지원하지 않아요. 크롬이나 사파리에서 열어 보세요.");
+          return;
+        }
+        if (!ttsChunks.length) ttsChunks = buildTtsChunks();
+        if (idx >= ttsChunks.length) {
+          ttsState = "idle";
+          ttsChunkIdx = 0;
+          updateTtsUi();
+          return;
+        }
+        ttsChunkIdx = idx;
+        ttsToken += 1;
+        const token = ttsToken;
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(ttsChunks[idx]);
+        utter.lang = "ko-KR";
+        utter.rate = ttsRate;
+        const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+        const koVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("ko"));
+        if (koVoice) utter.voice = koVoice;
+        utter.onend = () => {
+          if (token !== ttsToken) return;
+          speakFromChunk(idx + 1);
+        };
+        utter.onerror = () => {
+          if (token !== ttsToken) return;
+          ttsState = "idle";
+          updateTtsUi();
+        };
+        ttsState = "playing";
+        updateTtsUi();
+        window.speechSynthesis.speak(utter);
+      }
+
+      stopSpeech();
+      ttsChunks = buildTtsChunks();
+      const ttsPlayBtn = document.getElementById("ttsPlayBtn");
+      const ttsStopBtn = document.getElementById("ttsStopBtn");
+      if (ttsPlayBtn) {
+        ttsPlayBtn.addEventListener("click", () => {
+          if (!("speechSynthesis" in window)) {
+            showToast("이 브라우저에서는 음성 읽기를 지원하지 않아요. 크롬이나 사파리에서 열어 보세요.");
+            return;
+          }
+          if (ttsState === "playing") {
+            pauseSpeech();
+          } else if (ttsState === "paused") {
+            speakFromChunk(ttsChunkIdx);
+          } else {
+            ttsChunks = buildTtsChunks();
+            speakFromChunk(0);
+          }
+        });
+      }
+      if (ttsStopBtn) {
+        ttsStopBtn.addEventListener("click", stopSpeech);
+      }
+      document.querySelectorAll(".tts-rate-btn[data-rate]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          ttsRate = Number(btn.dataset.rate);
+          try { localStorage.setItem(TTS_RATE_KEY, String(ttsRate)); } catch {}
+          if (ratePopover) ratePopover.classList.remove("open");
+          if (ttsState === "playing") {
+            speakFromChunk(ttsChunkIdx);
+          } else {
+            updateTtsUi();
+          }
+        });
+      });
+
+      const starToggleBtn = document.getElementById("starToggleBtn");
+      if (starToggleBtn) {
+        starToggleBtn.addEventListener("click", () => {
+          if (starredDates.includes(selectedDate)) {
+            starredDates = starredDates.filter(d => d !== selectedDate);
+            showToast("책갈피에서 뺐어요.");
+          } else {
+            starredDates.push(selectedDate);
+            showToast("★ 말씀 책갈피에 저장했어요!");
+          }
+          try { localStorage.setItem(STAR_KEY, JSON.stringify(starredDates)); } catch {}
+          render();
+        });
+      }
+
+      const memoInput = document.getElementById("memoInput");
+      const memoSavedBadge = document.getElementById("memoSavedBadge");
+      if (memoInput) {
+        memoInput.value = memoMap[selectedDate] || "";
+        let memoTimer = null;
+        memoInput.addEventListener("input", () => {
+          memoMap[selectedDate] = memoInput.value;
+          try { localStorage.setItem(MEMO_KEY, JSON.stringify(memoMap)); } catch {}
+          if (memoSavedBadge) {
+            memoSavedBadge.classList.add("show");
+            clearTimeout(memoTimer);
+            memoTimer = setTimeout(() => memoSavedBadge.classList.remove("show"), 1200);
+          }
+        });
+      }
+
+      function wrapKakao(text) {
+        return String(text || "")
+          .trim()
+          .replace(/([.!?])\s+/g, "$1\n")
+          .replace(/,\s+(?=[가-힣]{4,})/g, ",\n");
+      }
+
+      const groupCopyBtn = document.getElementById("groupCopyBtn");
+      if (groupCopyBtn) {
+        groupCopyBtn.addEventListener("click", async () => {
+          const d = week.days[entry.dayIdx];
+          const myNote = (memoMap[selectedDate] || "").trim();
+          const txt = [
+            `[위드어스중앙교회 말씀 나눔]`,
+            `${selectedDate.replace(/-/g, ".")} (${d.label.match(/\(([일월화수목금토])\)/)?.[1] || ""})`,
+            ``,
+            String(d.title || "").trim(),
+            ``,
+            `■ 오늘의 말씀`,
+            wrapKakao(`"${d.verseText}"`),
+            `(${d.verseRef})`,
+            ``,
+            `■ 묵상 요약`,
+            wrapKakao(d.summary),
+            ``,
+            `■ 나눔 질문`,
+            ...(d.questions.length > 1 ? d.questions.map((q, i) => `${i + 1}. ${q}`) : d.questions),
+            ``,
+            `■ 오늘의 실천`,
+            wrapKakao(d.action),
+            ``,
+            `■ 짧은 기도`,
+            wrapKakao(d.prayer),
+            ...(myNote ? [``, `■ 내 묵상 한 줄`, wrapKakao(myNote)] : []),
+            ``,
+            `▶ 말씀 묵상 웹앱`,
+            `https://midiro70.github.io/withus-qt/`
+          ].join("\n");
+          try {
+            await navigator.clipboard.writeText(txt);
+            showToast("소그룹 나눔지를 복사했어요!");
+          } catch {
+            showToast("아래 내용을 길게 눌러 복사해 주세요.");
+          }
+          const gm = document.getElementById("groupModal");
+          const gmBody = document.getElementById("groupModalBody");
+          if (gm && gmBody) {
+            gmBody.textContent = txt;
+            gm.classList.add("open");
+            gm.setAttribute("aria-hidden", "false");
+          }
+        });
+      }
+
+      cardEl.querySelectorAll(".font-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          fontSizeMode = btn.dataset.fs;
+          try { localStorage.setItem(FONT_KEY, fontSizeMode); } catch {}
+          render();
+        });
+      });
+
+      // Complete button
+      const completeBtn = document.getElementById("completeBtn");
+      if (isDone) {
+        completeBtn.classList.add("completed");
+        completeBtn.textContent = entry.type === "sunday" ? "✓ 주일 말씀 완료됨" : "✓ 오늘 묵상 완료됨";
+      } else {
+        completeBtn.classList.remove("completed");
+        completeBtn.textContent = entry.type === "sunday" ? "주일 말씀 완료 체크" : "오늘 묵상 완료 체크";
+      }
+    }
+
+    // 팝오버(속도·글자 크기)는 바깥을 누르면 닫힌다 — 렌더링과 무관하게 항상 동작하도록 한 번만 등록
+    document.addEventListener("click", () => {
+      document.querySelectorAll(".mini-popover.open").forEach(el => el.classList.remove("open"));
+    });
+
+    document.getElementById("calToggleBtn").addEventListener("click", openCalendarModal);
+
+    document.getElementById("calModalCloseBtn").addEventListener("click", closeCalendarModal);
+
+    document.getElementById("calModal").addEventListener("click", (e) => {
+      if (e.target.id === "calModal") closeCalendarModal();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && document.getElementById("calModal").classList.contains("open")) {
+        closeCalendarModal();
+      }
+    });
+
+    document.getElementById("calPrevBtn").addEventListener("click", () => {
+      calMonth -= 1;
+      if (calMonth < 0) {
+        calMonth = 11;
+        calYear -= 1;
+      }
+      renderCalendar();
+    });
+
+    document.getElementById("calNextBtn").addEventListener("click", () => {
+      calMonth += 1;
+      if (calMonth > 11) {
+        calMonth = 0;
+        calYear += 1;
+      }
+      renderCalendar();
+    });
+
+    document.getElementById("completeBtn").addEventListener("click", () => {
+      if (completedDates.includes(selectedDate)) {
+        completedDates = completedDates.filter(d => d !== selectedDate);
+        showToast("완료 체크를 해제했어요.");
+      } else {
+        completedDates = [...completedDates, selectedDate];
+        showToast("완료 체크되었습니다!");
+      }
+      saveCompleted(completedDates);
+      render();
+    });
+
+    function wrapKoreanText(ctx, text, maxWidth) {
+      const words = String(text || "").split(/\s+/);
+      const lines = [];
+      let line = "";
+      for (let i = 0; i < words.length; i++) {
+        const test = line ? line + " " + words[i] : words[i];
+        if (ctx.measureText(test).width <= maxWidth) {
+          line = test;
+        } else {
+          if (line) lines.push(line);
+          if (ctx.measureText(words[i]).width > maxWidth) {
+            let chunk = "";
+            for (const ch of words[i]) {
+              if (ctx.measureText(chunk + ch).width > maxWidth) {
+                lines.push(chunk);
+                chunk = ch;
+              } else {
+                chunk += ch;
+              }
+            }
+            line = chunk;
+          } else {
+            line = words[i];
+          }
+        }
+      }
+      if (line) lines.push(line);
+      return lines;
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    const CHURCH_LOGO_DATA_URL = "";
+    const __logoImg = new Image();
+    __logoImg.src = CHURCH_LOGO_DATA_URL;
+
+    function buildInfographicCanvas(entry, week) {
+      const W = 1080;
+      const PAD = 52;
+      const INNER_W = W - PAD * 2;
+      const CARD_PAD = 42;
+      const TEXT_W = INNER_W - CARD_PAD * 2;
+
+      const tmpCanvas = document.createElement("canvas");
+      const tctx = tmpCanvas.getContext("2d");
+      const fontBase = '-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif';
+
+      const isSun = entry.type === "sunday";
+      const item = isSun ? null : week.days[entry.dayIdx];
+
+      const badgeText = isSun ? `위드어스중앙교회 · 주일 말씀 (${week.sundayDate})` : `위드어스중앙교회 · ${item.label}`;
+      const mainTitle = isSun ? week.title : item.title;
+      const subMeta = `${week.scripture} · ${week.preacher}`;
+
+      const blocks = isSun
+        ? [
+            { num: "01", label: "주일 설교 핵심 요약", text: week.sundaySummary, accent: false },
+            { num: "02", label: "한 주간 묵상 흐름", text: week.sundayOutline.join(" / "), accent: true }
+          ]
+        : [
+            { num: "01", label: `오늘의 말씀 (${item.verseRef})`, text: item.verseText, accent: true },
+            { num: "02", label: "설교 묵상", text: item.summary, accent: false },
+            { num: "03", label: "오늘의 묵상 질문", text: item.questions.join(" "), accent: false },
+            { num: "04", label: "오늘의 실천", text: item.action, accent: false },
+            { num: "05", label: "짧은 기도", text: item.prayer, accent: true }
+          ];
+
+      // Measure height dynamically with large readable fonts + web-app style header & footer
+      let totalH = 358;
+      tctx.font = `700 64px ${fontBase}`;
+      const titleLines = wrapKoreanText(tctx, mainTitle, TEXT_W);
+      totalH += titleLines.length * 84 + 44;
+
+      const measuredBlocks = blocks.map(b => {
+        tctx.font = `400 48px ${fontBase}`;
+        const lines = wrapKoreanText(tctx, b.text, TEXT_W - 40);
+        const boxH = 84 + lines.length * 68 + 38;
+        totalH += boxH + 26;
+        return { ...b, lines, boxH };
+      });
+      totalH += 270; // space for church footer card
+
+      const canvas = document.createElement("canvas");
+      canvas.width = W;
+      canvas.height = totalH;
+      const ctx = canvas.getContext("2d");
+
+      // Background
+      ctx.fillStyle = "#f6f4ef";
+      ctx.fillRect(0, 0, W, totalH);
+
+      // Header Banner (matching web app header)
+      const headerH = 302;
+      ctx.fillStyle = isSun ? "#9e3f31" : "#2c5545";
+      ctx.fillRect(0, 0, W, headerH);
+
+      // White Church Brand Pill with Logo
+      ctx.fillStyle = "#ffffff";
+      drawRoundRect(ctx, PAD, 36, 486, 62, 31);
+      ctx.fill();
+      // 교회 간판형 워드마크 (초록 + 네이비)
+      ctx.textAlign = "left";
+      ctx.font = `800 28px ${fontBase}`;
+      let brandX = PAD + 22;
+      ctx.fillStyle = "#349337";
+      ctx.fillText("위드어스", brandX, 79);
+      brandX += ctx.measureText("위드어스").width;
+      ctx.fillStyle = "#1e2c4a";
+      ctx.fillText("중앙교회", brandX, 79);
+      brandX += ctx.measureText("중앙교회").width + 6;
+      ctx.fillStyle = isSun ? "#9e3f31" : "#2f7d46";
+      ctx.font = `700 22px ${fontBase}`;
+      ctx.fillText("· 묵상", brandX, 78);
+
+      // Day Badge on right
+      ctx.fillStyle = "rgba(255,255,255,0.18)";
+      drawRoundRect(ctx, W - PAD - 320, 38, 320, 56, 28);
+      ctx.fill();
+      ctx.fillStyle = "#ffffff";
+      ctx.font = `700 26px ${fontBase}`;
+      const dayBadge = isSun ? `주일 설교 · ${week.sundayDate}` : item.label;
+      ctx.fillText(dayBadge, W - PAD - 294, 75);
+
+      // 예배 안내 (교회명 바로 아래)
+      ctx.fillStyle = "#d9b26f";
+      ctx.beginPath();
+      ctx.arc(PAD + 5, 124, 5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#f0d9a8";
+      ctx.font = `700 22px ${fontBase}`;
+      ctx.fillText("마가복음 강해 · 마가복음 13장 1-13절", PAD + 22, 132);
+
+      ctx.fillStyle = "rgba(255,255,255,0.92)";
+      ctx.font = `600 30px ${fontBase}`;
+      ctx.fillText(subMeta, PAD, 196);
+
+      ctx.fillStyle = "#d9b26f";
+      ctx.fillRect(PAD, 224, 90, 6);
+
+      // Main White Card
+      const cardY = 250;
+      const cardH = totalH - cardY - 246;
+      ctx.fillStyle = "#ffffff";
+      drawRoundRect(ctx, PAD, cardY, INNER_W, cardH, 24);
+      ctx.fill();
+      ctx.strokeStyle = "#e5dfd3";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      let curY = cardY + 70;
+      ctx.fillStyle = "#1f2421";
+      ctx.font = `700 64px ${fontBase}`;
+      titleLines.forEach(line => {
+        ctx.fillText(line, PAD + CARD_PAD, curY);
+        curY += 84;
+      });
+      curY += 24;
+
+      // Blocks
+      measuredBlocks.forEach(b => {
+        ctx.fillStyle = b.accent ? "#fbf6eb" : "#f8f9f7";
+        drawRoundRect(ctx, PAD + CARD_PAD, curY, TEXT_W, b.boxH, 16);
+        ctx.fill();
+
+        if (b.accent) {
+          ctx.fillStyle = "#a67c37";
+          ctx.fillRect(PAD + CARD_PAD, curY + 18, 7, b.boxH - 36);
+        }
+
+        ctx.fillStyle = isSun ? "#9e3f31" : "#2c5545";
+        ctx.font = `700 36px ${fontBase}`;
+        ctx.fillText(`${b.num}  ${b.label}`, PAD + CARD_PAD + 24, curY + 52);
+
+        ctx.fillStyle = "#1f2421";
+        ctx.font = `400 48px ${fontBase}`;
+        let ty = curY + 120;
+        b.lines.forEach(line => {
+          ctx.fillText(line, PAD + CARD_PAD + 24, ty);
+          ty += 68;
+        });
+
+        curY += b.boxH + 26;
+      });
+
+      // Church Footer Card (matching web app footer)
+      const footY = totalH - 214;
+      ctx.fillStyle = "#ffffff";
+      drawRoundRect(ctx, PAD, footY, INNER_W, 178, 20);
+      ctx.fill();
+      ctx.strokeStyle = "#e5dfd3";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.textAlign = "center";
+      ctx.font = `800 30px ${fontBase}`;
+      const wm1 = "위드어스", wm2 = "중앙교회";
+      const wmW = ctx.measureText(wm1).width + ctx.measureText(wm2).width;
+      let wmx = W / 2 - wmW / 2;
+      ctx.fillStyle = "#349337";
+      ctx.fillText(wm1, wmx, footY + 52);
+      wmx += ctx.measureText(wm1).width;
+      ctx.fillStyle = "#1e2c4a";
+      ctx.fillText(wm2, wmx, footY + 52);
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#4b524d";
+      ctx.font = `500 25px ${fontBase}`;
+      ctx.fillText("경기도 용인시 기흥구 신정로41번길 52-12 (신갈동)  |  TEL 031-274-7575", W / 2, footY + 106);
+      ctx.fillStyle = isSun ? "#9e3f31" : "#2c5545";
+      ctx.font = `700 25px ${fontBase}`;
+      ctx.fillText("유튜브 @위드어스중앙교회  ·  midiro70.github.io/withus-qt", W / 2, footY + 146);
+      ctx.textAlign = "left";
+
+      return canvas;
+    }
+
+    // 공유·복사용 문구 (웹앱 주소 + 설교 영상 링크)
+    const SHARE_APP_URL = "https://midiro70.github.io/withus-qt/";
+
+    function buildShareText(ytUrl) {
+      return `📖 오늘의 말씀 묵상 보기: ${SHARE_APP_URL}\n▶ 설교 말씀 듣기: ${ytUrl}`;
+    }
+
+    let lastGeneratedDataUrl = "";
+    let lastGeneratedFileName = "위드어스중앙교회_묵상카드.png";
+    let lastShareLink = "";
+
+    function openShareModal(dataUrl, fileName, ytUrl) {
+      lastGeneratedDataUrl = dataUrl;
+      lastGeneratedFileName = fileName;
+      lastShareLink = ytUrl;
+      document.getElementById("sharePreviewImg").src = dataUrl;
+      const linkEl = document.getElementById("shareLinkBox");
+      linkEl.href = ytUrl;
+      linkEl.textContent = "▶ 유튜브 설교 해당 구간 바로 열기";
+      document.getElementById("shareModal").classList.add("open");
+    }
+
+    document.getElementById("modalCloseBtn").addEventListener("click", () => {
+      document.getElementById("shareModal").classList.remove("open");
+    });
+
+    document.getElementById("shareModal").addEventListener("click", (e) => {
+      if (e.target.id === "shareModal") {
+        document.getElementById("shareModal").classList.remove("open");
+      }
+    });
+
+    document.getElementById("downloadImgBtn").addEventListener("click", () => {
+      if (!lastGeneratedDataUrl) return;
+      const a = document.createElement("a");
+      a.href = lastGeneratedDataUrl;
+      a.download = lastGeneratedFileName;
+      a.click();
+      showToast("인포그래픽 이미지를 저장했어요.");
+    });
+
+    document.getElementById("copyYtLinkBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(buildShareText(lastShareLink));
+        showToast("묵상 링크와 설교 링크를 함께 복사했어요!");
+      } catch {
+        showToast("링크 복사에 실패했습니다.");
+      }
+    });
+
+    document.getElementById("shareBtn").addEventListener("click", async () => {
+      const entry = DATE_MAP[selectedDate] || { weekIdx: 0, type: "day", dayIdx: 0 };
+      const week = WEEKS[entry.weekIdx];
+      const ytUrl = entry.type === "sunday"
+        ? `https://www.youtube.com/watch?v=${week.videoId}&t=${week.sermonStartSec}s`
+        : `https://www.youtube.com/watch?v=${week.videoId}&t=${week.days[entry.dayIdx].timestampSec}s`;
+
+      const fileName = `위드어스중앙교회_묵상_${selectedDate}.png`;
+      const canvas = buildInfographicCanvas(entry, week);
+      const dataUrl = canvas.toDataURL("image/png");
+
+      const shareText = buildShareText(ytUrl);
+
+      try {
+        await navigator.clipboard.writeText(shareText);
+      } catch {}
+
+      try {
+        const blob = await new Promise(resolve => canvas.toBlob(resolve, "image/png"));
+        const file = new File([blob], fileName, { type: "image/png" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          showToast("묵상·설교 링크가 복사되었어요! 이미지 전송 후 붙여넣으세요.");
+          await navigator.share({
+            title: `위드어스중앙교회 묵상 (${selectedDate})`,
+            text: shareText,
+            files: [file]
+          });
+          return;
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+
+      openShareModal(dataUrl, fileName, ytUrl);
+    });
+
+    const groupModal = document.getElementById("groupModal");
+    const groupModalClose = document.getElementById("groupModalClose");
+    const groupModalDoneBtn = document.getElementById("groupModalDoneBtn");
+    const groupModalCopyBtn = document.getElementById("groupModalCopyBtn");
+    function closeGroupModal() {
+      if (!groupModal) return;
+      groupModal.classList.remove("open");
+      groupModal.setAttribute("aria-hidden", "true");
+    }
+    if (groupModalClose) groupModalClose.addEventListener("click", closeGroupModal);
+    if (groupModalDoneBtn) groupModalDoneBtn.addEventListener("click", closeGroupModal);
+    if (groupModal) {
+      groupModal.addEventListener("click", (e) => {
+        if (e.target === groupModal) closeGroupModal();
+      });
+    }
+    if (groupModalCopyBtn) {
+      groupModalCopyBtn.addEventListener("click", async () => {
+        const gmBody = document.getElementById("groupModalBody");
+        if (!gmBody) return;
+        try {
+          await navigator.clipboard.writeText(gmBody.textContent);
+          showToast("소그룹 나눔지를 다시 복사했어요!");
+        } catch {
+          showToast("복사에 실패했습니다.");
+        }
+      });
+    }
+
+    render();
+  </script>
+</body>
+</html>

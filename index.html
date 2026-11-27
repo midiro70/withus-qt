@@ -1710,7 +1710,7 @@
       </div>
       <div class="footer-links">
         <a class="footer-link-btn" href="https://www.youtube.com/@%EC%9C%84%EB%93%9C%EC%96%B4%EC%8A%A4%EC%A4%91%EC%95%99%EA%B5%90%ED%9A%8C">교회 유튜브</a>
-        <a class="footer-link-btn" href=https://midiro70.github.io/withus-qt/>묵상 웹앱 주소</a>
+        <a class="footer-link-btn" href=https://bit.ly/WithUsCentralQT>묵상 웹앱 주소</a>
       </div>
     </footer>
   </div>
@@ -2586,7 +2586,7 @@
             ...(myNote ? [``, `■ 내 묵상 한 줄`, wrapKakao(myNote)] : []),
             ``,
             `▶ 말씀 묵상 웹앱`,
-            `https://midiro70.github.io/withus-qt/`
+            `https://bit.ly/WithUsCentralQT`
           ].join("\n");
           try {
             await navigator.clipboard.writeText(txt);
@@ -2889,14 +2889,14 @@
       ctx.fillText("경기도 용인시 기흥구 신정로41번길 52-12 (신갈동)  |  TEL 031-274-7575", W / 2, footY + 106);
       ctx.fillStyle = isSun ? "#9e3f31" : "#2c5545";
       ctx.font = `700 25px ${fontBase}`;
-      ctx.fillText("유튜브 @위드어스중앙교회  ·  midiro70.github.io/withus-qt", W / 2, footY + 146);
+      ctx.fillText("유튜브 @위드어스중앙교회  ·  bit.ly/WithUsCentralQT", W / 2, footY + 146);
       ctx.textAlign = "left";
 
       return canvas;
     }
 
     // 공유·복사용 문구 (웹앱 주소 + 설교 영상 링크)
-    const SHARE_APP_URL = "https://midiro70.github.io/withus-qt/";
+    const SHARE_APP_URL = "https://bit.ly/WithUsCentralQT";
 
     function buildShareText(ytUrl) {
       return `📖 오늘의 말씀 묵상 보기: ${SHARE_APP_URL}\n▶ 설교 말씀 듣기: ${ytUrl}`;
